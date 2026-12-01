@@ -37,6 +37,10 @@ You might want to visit companion websites:
 
 <!-- This website is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on [GitHub Pages](https://pages.github.com). -->
 
+## Press
+
+- November 2026: panellist on AI governance at Platform Leaders 2026 (London), quoted in The Innovator, [Key Takeaways From Platform Leaders 2026](https://theinnovator.news/key-takeaways-from-platform-leaders-2026/).
+
 ## Contact
 
 <address>
